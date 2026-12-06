@@ -5,8 +5,7 @@
 Dependencies: `gcc, make`
 
 ```shell
-git clone https://github.com/PaperFanz/laser.git
-git checkout testing
+git clone https://github.com/Richard-de-Jesus/laser.git
 cd laser/src
 make
 sudo make install
@@ -32,8 +31,7 @@ Dependencies: `xcode command line tools`
 
 ```shell
 xcode-select --install
-git clone https://github.com/PaperFanz/laser.git
-git checkout testing
+git clone https://github.com/Richard-de-Jesus/laser.git
 cd laser/src
 make
 sudo make install
